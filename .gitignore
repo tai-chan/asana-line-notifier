@@ -1,0 +1,28 @@
+# LINE API設定ファイル（機密情報）
+line-config.json
+
+# ngrok設定・認証情報（機密情報）
+ngrok_recovery_codes.txt
+
+# Chrome拡張機能の一時ファイル
+*.crx
+*.pem
+
+# デバッグログ
+debug.log
+console.log
+
+# OS固有ファイル
+.DS_Store
+Thumbs.db
+
+# エディタ設定
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 一時ファイル
+tmp/
+temp/
+*.tmp

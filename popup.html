@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asana LINE Notifier</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 説明欄 → LINE</h1>
+            <p>Asanaの説明をLINEに送信</p>
+        </header>
+        
+        <div class="status" id="status">
+            <span class="status-indicator" id="statusIndicator">⚪</span>
+            <span id="statusText">設定を確認中...</span>
+        </div>
+        
+        <div class="config-section">
+            <h3>🔧 設定</h3>
+            
+            <div class="input-group">
+                <label for="lineToken">LINE Bot Token:</label>
+                <input type="password" id="lineToken" placeholder="LINE Bot Channel Access Token">
+            </div>
+            
+            <div class="input-group">
+                <label for="lineGroupId">LINE Group ID:</label>
+                <input type="text" id="lineGroupId" placeholder="グループID (例: Cxxxxx...)">
+            </div>
+            
+            <button id="saveSettings" class="btn btn-primary">💾 設定保存</button>
+        </div>
+        
+        <div class="actions-section">
+            <h3>🚀 アクション</h3>
+            
+            <button id="toggleSendButton" class="btn btn-primary">
+                📱 送信ボタン表示/非表示
+            </button>
+            
+            <button id="sendDescription" class="btn btn-success">
+                📤 説明をLINEに送信
+            </button>
+            
+            <button id="testNotification" class="btn btn-secondary">
+                📤 テスト通知送信
+            </button>
+        </div>
+        
+        <div class="recent-notifications">
+            <h3>📨 最近の通知</h3>
+            <div id="recentList" class="notification-list">
+                <p class="no-notifications">まだ通知がありません</p>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="help-links">
+                <a href="#" id="helpLink">❓ ヘルプ</a>
+                <a href="#" id="settingsLink">⚙️ 詳細設定</a>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

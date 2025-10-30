@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Asana Description to LINE",
+  "version": "1.0.0",
+  "description": "Asanaの説明欄をワンクリックでLINEに送信するChrome拡張機能",
+  
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs",
+    "scripting"
+  ],
+  
+  "host_permissions": [
+    "https://app.asana.com/*",
+    "https://api.line.me/*"
+  ],
+  
+  "content_scripts": [
+    {
+      "matches": ["https://app.asana.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Asana Description to LINE"
+  },
+  
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "channel": {
+    "id": "YOUR_CHANNEL_ID",
+    "secret": "YOUR_CHANNEL_SECRET",
+    "accessToken": "YOUR_CHANNEL_ACCESS_TOKEN"
+  },
+  "line": {
+    "groupId": "YOUR_LINE_GROUP_ID"
+  },
+  "settings": {
+    "description": "LINE Messaging API設定ファイル",
+    "version": "1.0.0",
+    "lastUpdated": "2025-09-17"
+  }
+}
